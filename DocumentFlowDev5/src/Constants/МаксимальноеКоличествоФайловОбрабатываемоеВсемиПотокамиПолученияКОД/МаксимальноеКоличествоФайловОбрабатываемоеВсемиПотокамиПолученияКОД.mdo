@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9f18e8ab-70ca-45b0-bba2-5b520a8e1ea7">
+  <producedTypes>
+    <managerType typeId="901959a4-25af-4253-8618-1d0804b2e073" valueTypeId="ac9ae5c2-d089-4fd2-bfef-9afd9e75f3b1"/>
+    <valueManagerType typeId="27da6640-5945-4753-88db-5b75c132d3d8" valueTypeId="592df84b-bbe3-444f-af41-fb61d5f63e9a"/>
+    <valueKeyType typeId="9512f5f1-b227-4d14-9032-13a86a105604" valueTypeId="f349c253-0026-42cf-9890-3d90c89aeae7"/>
+  </producedTypes>
+  <name>МаксимальноеКоличествоФайловОбрабатываемоеВсемиПотокамиПолученияКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальное количество файлов, обрабатываемое всеми потоками получения</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>6</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

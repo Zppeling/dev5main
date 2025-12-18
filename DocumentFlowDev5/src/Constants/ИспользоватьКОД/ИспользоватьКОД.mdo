@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b69adbde-4469-4f0b-8c44-0a3c3f26da35">
+  <producedTypes>
+    <managerType typeId="dd30b19e-f009-4bc0-8e0a-2144b3d677df" valueTypeId="0a701843-964b-4a62-ad32-092f96acd375"/>
+    <valueManagerType typeId="99de5dd1-0a0c-4f7a-a546-aa5167ce3ee2" valueTypeId="cbd42688-e2a6-4236-8d1c-aa662a6dc7ec"/>
+    <valueKeyType typeId="a96679cc-3eee-5cba-9eef-f4af98b64165" valueTypeId="ff0b93b9-d3d4-5461-8fd9-7b3f07349c66"/>
+  </producedTypes>
+  <name>ИспользоватьКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать КОД</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

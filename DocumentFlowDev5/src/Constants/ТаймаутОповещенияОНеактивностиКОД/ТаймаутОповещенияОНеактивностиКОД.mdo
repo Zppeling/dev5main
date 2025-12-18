@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dce9f9d4-ea90-4b23-a212-3d35ce7fd00b">
+  <producedTypes>
+    <managerType typeId="1b9aead5-ab6d-4d09-a6e3-4ce1a947bda2" valueTypeId="ba27ded9-275d-47a3-99a1-d690d88a4288"/>
+    <valueManagerType typeId="1fa32f87-b4fd-4fda-91a0-dc1f3a8a215a" valueTypeId="c13e8371-0d59-4484-a6df-1524fd0d8b36"/>
+    <valueKeyType typeId="8e5e2c28-a833-5658-b166-b54f99af4d37" valueTypeId="e2ee63f5-b598-5c05-ac76-9c2f05a314a2"/>
+  </producedTypes>
+  <name>ТаймаутОповещенияОНеактивностиКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Таймаут оповещения о неактивности КОД</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

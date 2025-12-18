@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="926d2529-0669-4d2f-a35c-93c754bbd698">
+  <name>ОстальныеУзлыКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остальные узлы КОД</value>
+  </synonym>
+  <type>
+    <types>FixedArray</types>
+  </type>
+</mdclass:SessionParameter>

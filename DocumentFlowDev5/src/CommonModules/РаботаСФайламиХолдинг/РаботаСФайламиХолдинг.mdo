@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c78a8c75-6305-4bd1-b80b-ee8ea93dba51">
+  <name>РаботаСФайламиХолдинг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Работа с файлами холдинг</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

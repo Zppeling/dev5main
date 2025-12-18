@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2cef9139-b46f-4b3a-b2b7-5b61680f3a0a">
+  <producedTypes>
+    <refType typeId="a4462744-8d99-44b4-9b29-d2e1543d662c" valueTypeId="d4ece5ff-ac89-4a58-a141-1fdc385d649d"/>
+    <listType typeId="a12f5faf-8ee2-4baa-8d45-ca7030074b01" valueTypeId="3b6bb1e6-42b9-458e-90ff-48f9e28eceb0"/>
+    <managerType typeId="bb8f4f18-f26c-47ce-98c9-6d91c3e4d149" valueTypeId="92ea78ac-b5ad-4ba9-a620-3d88870a44c9"/>
+  </producedTypes>
+  <name>ПричиныОтказаЗаписиДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины отказа записи данных КОД</value>
+  </synonym>
+  <comment>Причины, по которым данные, пришедшие по обмену, могут быть не приняты</comment>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6d8f2c0b-5292-4137-a4fc-82f17e7fedbf">
+    <name>ДанныеУстарели</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные устарели</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="27f431a3-b9ad-4192-9bee-709b0d42e68e">
+    <name>Коллизия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коллизия</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

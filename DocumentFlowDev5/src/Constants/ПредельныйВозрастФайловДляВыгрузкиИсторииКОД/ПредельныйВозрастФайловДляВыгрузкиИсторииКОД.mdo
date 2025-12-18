@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="92157d91-017e-4e38-93d6-796d6a9245f0">
+  <producedTypes>
+    <managerType typeId="df569858-b634-4b14-9447-8e1f7c895df5" valueTypeId="e8ff4447-1f71-4ea1-8866-4c17bb44ead9"/>
+    <valueManagerType typeId="c9791aa5-23e9-4d63-a69b-688107e0e606" valueTypeId="1d95d79b-6e90-4f5d-81cf-4c576d9ed7dc"/>
+    <valueKeyType typeId="6c8275d5-d593-495d-bd86-5f9fd3b66748" valueTypeId="ddd5c65e-2fe0-444e-959e-144c5e16d261"/>
+  </producedTypes>
+  <name>ПредельныйВозрастФайловДляВыгрузкиИсторииКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предельный возраст файлов для выгрузки истории КОД, сек</value>
+  </synonym>
+  <comment>Возраст незагруженных файлов, по достижении которого прекращается выгрузка исторических данных</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

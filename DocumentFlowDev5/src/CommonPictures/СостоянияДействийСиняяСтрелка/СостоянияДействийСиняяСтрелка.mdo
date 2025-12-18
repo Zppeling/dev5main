@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3847d736-c009-42fb-a073-f3c615945beb">
+  <name>СостоянияДействийСиняяСтрелка</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния действий синяя стрелка</value>
+  </synonym>
+</mdclass:CommonPicture>

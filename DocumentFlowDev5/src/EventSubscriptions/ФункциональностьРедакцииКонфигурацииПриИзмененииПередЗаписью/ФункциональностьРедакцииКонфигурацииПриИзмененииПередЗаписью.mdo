@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="406b6a74-1d72-429b-b597-43eb3dc83696">
+  <name>ФункциональностьРедакцииКонфигурацииПриИзмененииПередЗаписью</name>
+  <synonym>
+    <key>ru</key>
+    <value>Функциональность редакции конфигурации при изменении перед записью</value>
+  </synonym>
+  <source>
+    <types>ConstantValueManager.ИспользоватьКОД</types>
+  </source>
+  <event>BeforeWrite</event>
+  <handler>CommonModule.РедакцииКонфигурацииСлужебный.ФункциональностьРедакцииКонфигурацииПриИзмененииПередЗаписью</handler>
+</mdclass:EventSubscription>

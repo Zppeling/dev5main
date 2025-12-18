@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a385044-8227-4820-8792-9597596fd364">
+  <producedTypes>
+    <refType typeId="8f74256a-368b-41a9-bb55-117f11698bbd" valueTypeId="9e0cf57c-9881-47ff-aa7c-9305394ad55b"/>
+    <listType typeId="42c567a5-2d22-41d8-bb9b-889397e78a88" valueTypeId="ad69c95e-5745-43df-919b-ad3d0439600f"/>
+    <managerType typeId="5e1a4a9e-882f-4850-ad6e-62d8be4764bd" valueTypeId="87d4aac0-0f7f-4139-8b50-a35f2fc74fe1"/>
+  </producedTypes>
+  <name>РазмещениеДанныхВУзлахКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размещение данных в узлах КОД</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="807bbf7b-ba01-49cd-b9d2-5692d188add4">
+    <name>Везде</name>
+    <synonym>
+      <key>ru</key>
+      <value>Везде</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="112d7a11-7be3-41d5-87eb-0e927ef60203">
+    <name>ВИсточникеИЦентре</name>
+    <synonym>
+      <key>ru</key>
+      <value>В источнике и центре</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="08dd760f-5de0-402d-b0bb-38e3575d1fc6">
+    <name>ПоПравамИСсылкам</name>
+    <synonym>
+      <key>ru</key>
+      <value>По правам и ссылкам</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="26e62b8e-34b8-4d73-8cd5-6819cb6f46c6">
+    <name>ПоСубъектамВладельцамИСсылкам</name>
+    <synonym>
+      <key>ru</key>
+      <value>По субъектам владельцам данных и ссылкам</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7598907f-ca45-4267-930b-9526c0013e6c">
+    <name>ТолькоВИсточнике</name>
+    <synonym>
+      <key>ru</key>
+      <value>Только в источнике</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="31380d7a-d0d6-45ae-ac4f-eb64cf90e27f">
+  <name>ДиспетчерОтправкиКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Диспетчер отправки КОД</value>
+  </synonym>
+  <methodName>CommonModule.КОДОтправка.ДиспетчерОтправкиКОД</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

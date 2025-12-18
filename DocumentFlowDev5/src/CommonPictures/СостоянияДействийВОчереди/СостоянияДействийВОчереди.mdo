@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3975b089-65e0-4dd5-a6f8-4b0ceb555ced">
+  <name>СостоянияДействийВОчереди</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния действий в очереди</value>
+  </synonym>
+</mdclass:CommonPicture>

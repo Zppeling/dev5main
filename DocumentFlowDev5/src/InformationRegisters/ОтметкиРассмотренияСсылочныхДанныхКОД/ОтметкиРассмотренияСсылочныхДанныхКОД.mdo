@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="34f60cc1-7a55-414e-b84b-79e58c2f3459">
+  <producedTypes>
+    <selectionType typeId="293e8caf-04b1-4ca2-9dd1-f160308b6f25" valueTypeId="6cc015a1-94a1-4b02-8d76-e08a990188de"/>
+    <listType typeId="27b35453-c455-4bf9-9d9d-c8eb75360f83" valueTypeId="76dbd662-26a0-4b5d-9a5e-ef839bb08874"/>
+    <managerType typeId="eb90a880-89ac-4afd-9de5-1a2e951d7dc2" valueTypeId="99b05f6c-bd34-4156-ae02-4f669e6ff2b1"/>
+    <recordSetType typeId="d798c450-3426-4104-b6bc-f67ae515f6be" valueTypeId="b071ef91-a6d8-4e26-93a9-e72540215947"/>
+    <recordKeyType typeId="dca3bd49-695a-4228-884d-8fb629f5c733" valueTypeId="3125a8e7-fc02-4f2a-ac42-22446cd83783"/>
+    <recordType typeId="93afe897-8e88-4f91-bdd8-78a1ad0ad5ae" valueTypeId="4daa3cdd-a011-438d-9ca3-11357fc9e1aa"/>
+    <recordManagerType typeId="e07e8da4-4156-4249-ab81-945db64b18b4" valueTypeId="cafa677b-0a6e-414c-8abb-bd38c7366c80"/>
+  </producedTypes>
+  <name>ОтметкиРассмотренияСсылочныхДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отметки рассмотрения ссылочных данных КОД</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultListForm>InformationRegister.ОтметкиРассмотренияСсылочныхДанныхКОД.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="14fa47ff-02bc-46e9-8be5-71c618ee0b90">
+    <name>Отметка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отметка</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+  </resources>
+  <resources uuid="e76348a0-bfc1-4506-8dfd-c3c28b80a5ab">
+    <name>ХешСуммаMD5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Хеш сумма MD5</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ХешСуммаMD5</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="42e3804f-8df2-4533-9686-7d764e25d773">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="c797e777-c2f1-4377-b4f8-17a764a79c4a">
+    <name>ИдентификаторКлюча</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор ключа</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </dimensions>
+  <dimensions uuid="9b75f977-36bb-4f4d-825d-a6e29e3af84a">
+    <name>ТипКлюча</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тип ключа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИдентификаторыОбъектовРасширений</types>
+      <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="45bc9283-5db1-42d0-a260-efae9f269d19">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:InformationRegister>

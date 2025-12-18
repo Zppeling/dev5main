@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd84c1a6-fe6a-4917-aac0-314522d0dcff">
+  <producedTypes>
+    <containerType typeId="42b54fa5-bad4-486e-8839-16669f6b44ae" valueTypeId="d2f8cf45-5997-4193-81af-44b71a219f4b"/>
+  </producedTypes>
+  <name>СсылочныеОбъектыКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ссылочные объекты КОД</value>
+  </synonym>
+  <type>
+    <types>CatalogObject.ОбработкиОбъектов</types>
+    <types>BusinessProcessObject.Подписание</types>
+    <types>CatalogObject.ШаблоныУтверждения</types>
+    <types>CatalogObject.ДействияСогласования</types>
+    <types>BusinessProcessObject.Утверждение</types>
+    <types>CatalogObject.ШаблоныСогласования</types>
+    <types>CatalogObject.ШаблоныРассмотрения</types>
+    <types>CatalogObject.ШаблоныОзнакомления</types>
+    <types>CatalogObject.Контрагенты</types>
+    <types>CatalogObject.ДействияУтверждения</types>
+    <types>CatalogObject.Мероприятия</types>
+    <types>CatalogObject.ДокументыПредприятия</types>
+    <types>CatalogObject.ДействияПодписания</types>
+    <types>CatalogObject.ОчередьЗаданийДокументооборота</types>
+    <types>CatalogObject.ШаблоныИсполнения</types>
+    <types>CatalogObject.ШаблоныРегистрации</types>
+    <types>CatalogObject.ШаблоныПодписания</types>
+    <types>CatalogObject.ШаблоныПриглашения</types>
+    <types>CatalogObject.ДействияИсполнения</types>
+    <types>BusinessProcessObject.РешениеВопросовВыполненияЗадач</types>
+    <types>CatalogObject.ТомаХраненияФайлов</types>
+    <types>BusinessProcessObject.Исполнение</types>
+    <types>CatalogObject.ПравилаРазмещенияФайловВТомах</types>
+    <types>BusinessProcessObject.Согласование</types>
+    <types>CatalogObject.ДействияРегистрации</types>
+    <types>BusinessProcessObject.Ознакомление</types>
+    <types>TaskObject.ЗадачаИсполнителя</types>
+    <types>BusinessProcessObject.Рассмотрение</types>
+    <types>BusinessProcessObject.КомплексныйПроцесс</types>
+    <types>CatalogObject.ДействияОзнакомления</types>
+    <types>CatalogObject.ШаблоныКомплексныхБизнесПроцессов</types>
+    <types>BusinessProcessObject.Приглашение</types>
+    <types>BusinessProcessObject.Регистрация</types>
+  </type>
+</mdclass:DefinedType>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7e2c9251-cef1-4329-8be6-55d9810060c3">
+  <name>СостоянияУзловКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния узлов КОД</value>
+  </synonym>
+</mdclass:CommonPicture>

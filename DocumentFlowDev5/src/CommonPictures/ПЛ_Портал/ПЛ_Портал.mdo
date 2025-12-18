@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="98c93d97-f97f-485c-a6fc-f87d89024922">
+  <name>ПЛ_Портал</name>
+  <synonym>
+    <key>ru</key>
+    <value>Портал (пл)</value>
+  </synonym>
+  <comment>//&lt;&lt;Портал-Юг, Богатов, 2023.08.09 [Н/Д]</comment>
+</mdclass:CommonPicture>

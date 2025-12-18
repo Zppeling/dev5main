@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b387613-c7fa-47b5-97d6-b37578ce7cc6">
+  <name>ОбновлениеИсторическихДанныхВУзлахКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обновление исторических данных в узлах КОД при расширении доступа</value>
+  </synonym>
+  <comment>Ищет в ЦУ объекты, доступ к которым появился в ПУ, но их еще нет в ПУ</comment>
+  <methodName>CommonModule.КОДСлужебный.ОбновлениеИсторическихДанныхВУзлахКОД</methodName>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

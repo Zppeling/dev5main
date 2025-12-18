@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5ae42c56-1104-470a-933f-9f9c60fdd162">
+  <producedTypes>
+    <selectionType typeId="bc5fdfe4-4d98-4279-b662-22c3588f04d6" valueTypeId="ae841f46-8f4f-4112-a389-54eefad5df8d"/>
+    <listType typeId="08582793-7a21-4e9f-82e0-7b1bd0910a46" valueTypeId="c3f22c66-b0d5-4be4-b2a6-105cd3ecda5a"/>
+    <managerType typeId="920bd699-8282-4efd-b160-a296858e04ec" valueTypeId="c94c9420-70d4-4346-aa9d-d8007a5e00cf"/>
+    <recordSetType typeId="63feb19f-07d5-47e2-a767-5431e0ecb1ff" valueTypeId="d17d877e-47e0-471c-b30b-3347cee354e3"/>
+    <recordKeyType typeId="8383f522-7da6-4fd1-b484-6af9958e81c9" valueTypeId="cd77eb79-d535-458f-8efe-711a3f4ede9e"/>
+    <recordType typeId="392d33fe-598a-4901-a62a-fc586cad544b" valueTypeId="89592a81-4687-42e3-825a-aecf12731335"/>
+    <recordManagerType typeId="875072ce-3dff-4550-b04a-e5a23054fcd4" valueTypeId="529ee702-1b8a-46f2-a2ff-ddaa7c061495"/>
+  </producedTypes>
+  <name>УдалитьНаличиеДанныхВУзлахКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>(Удалить) Наличие данных в узлах</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="9c044820-ac91-472b-a642-dfaaef5c5b3e">
+    <name>Ключ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ</value>
+    </synonym>
+    <type>
+      <types>AnyRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="0177ad8e-058a-41ea-a9c0-db8a69120c8b">
+    <name>Объект</name>
+    <synonym>
+      <key>ru</key>
+      <value>Объект</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИдентификаторыОбъектовРасширений</types>
+      <types>CatalogRef.ИдентификаторыОбъектовМетаданных</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="9b4c43fc-021b-4367-874f-17ce57e7c499">
+    <name>Узел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УзлыКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+  </dimensions>
+</mdclass:InformationRegister>

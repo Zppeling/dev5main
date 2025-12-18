@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="509cdbb8-0c43-4330-b989-5e5472a124ac">
+  <name>КОДПриЗаписиСсылочногоОбъекта</name>
+  <synonym>
+    <key>ru</key>
+    <value>При записи ссылочного объекта (КОД)</value>
+  </synonym>
+  <source>
+    <types>DefinedType.СсылочныеОбъектыКОД</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.КОДСобытия.ПриЗаписиОбъекта</handler>
+</mdclass:EventSubscription>

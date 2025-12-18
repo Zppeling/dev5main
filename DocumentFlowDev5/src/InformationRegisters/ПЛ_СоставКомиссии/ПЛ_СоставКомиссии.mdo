@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="87a18965-822a-45bb-a5b6-8fb023b27d6c">
+  <producedTypes>
+    <selectionType typeId="a8470bad-c1db-455e-8685-4892857801a5" valueTypeId="8b338887-1a69-4439-861e-e778c4f76a8f"/>
+    <listType typeId="ed092e4e-e925-45be-bb80-ada9969864d7" valueTypeId="4c829555-8f04-4eab-8597-e0c7eb14b149"/>
+    <managerType typeId="89d5db85-2de9-412d-8ede-cdd401bd84b6" valueTypeId="bd58b2e9-fcfb-40bd-afab-54f4aebba2c6"/>
+    <recordSetType typeId="975c6293-2ced-4f42-b885-45c7f6ce604a" valueTypeId="a70d2435-0eec-402b-993c-4e8e57649c06"/>
+    <recordKeyType typeId="9635a884-0191-4fdb-8985-579553225afb" valueTypeId="d69d306a-60d0-458d-90df-1b326a4d6672"/>
+    <recordType typeId="66f3f7b3-cd5a-450e-9e42-dd50b5c7a398" valueTypeId="574230c0-702b-4089-b5b2-37dfb83a02b4"/>
+    <recordManagerType typeId="c3c4df00-0c01-4184-8e9b-79e6916289b6" valueTypeId="6f9b91e6-bb64-4b60-9b72-4f0a8c9ec8f8"/>
+  </producedTypes>
+  <name>ПЛ_СоставКомиссии</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состав комиссии (Финансовая документация)</value>
+  </synonym>
+  <comment>//&lt;&lt; Портал-Юг, Петрова М.Д., 26.10.2023  [Автоподстановка_Комиссия_Регистр соответствия]</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="92ea3d45-1a3d-4aa6-9306-32b211bb6b10">
+    <name>Порядок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Порядок</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="db9fd8b9-f110-4bfc-9178-13780b7f1163">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="0bffc66a-262d-4e08-a22d-0ae4b389c99b">
+    <name>ВидДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид документа</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыДокументов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="a4ec9e95-b796-4094-aad1-eac8184c68f6">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+      <types>CatalogRef.ПолныеРоли</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="88548260-d14b-42dd-a267-799a3592807a">
+  <producedTypes>
+    <managerType typeId="8004087a-a6af-4f4f-98a9-f6d7bb6a63e7" valueTypeId="7d211537-13ff-4311-9aa6-1cb861fc19b6"/>
+    <valueManagerType typeId="95ff2f01-a987-482c-b056-86a195504d6e" valueTypeId="1915039c-6051-49de-b4a2-7076619444ef"/>
+    <valueKeyType typeId="f1d81d3c-c07d-5b08-90b4-bd326e62ddf1" valueTypeId="12fefb76-331e-5ced-a061-dac41f8ccdc8"/>
+  </producedTypes>
+  <name>СрокХраненияНепринятыхВерсийДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Срок хранения непринятых версий данных</value>
+  </synonym>
+  <comment>Дни</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

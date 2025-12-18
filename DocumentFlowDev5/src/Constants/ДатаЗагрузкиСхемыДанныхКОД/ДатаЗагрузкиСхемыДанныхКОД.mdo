@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5c3bd71f-9d58-4c36-8831-16314a62496d">
+  <producedTypes>
+    <managerType typeId="ab76831e-8ee3-4700-a0b5-f6e7e15aa3b0" valueTypeId="1ac5c70c-f2ed-46df-b22d-ca8091e9b29a"/>
+    <valueManagerType typeId="fa14a3ad-5909-4d81-9d9f-4d659aab1e41" valueTypeId="9f291356-3414-4bc9-9f65-6d2bcf09a918"/>
+    <valueKeyType typeId="f623c7a9-29aa-461e-a5be-10de3d47b891" valueTypeId="475f092f-48f4-416c-8d53-7f2d4dc00cb0"/>
+  </producedTypes>
+  <name>ДатаЗагрузкиСхемыДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Дата загрузки схемы данных КОД</value>
+  </synonym>
+  <type>
+    <types>Date</types>
+    <dateQualifiers/>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

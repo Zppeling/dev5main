@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="417ee190-f052-40f9-8f1e-055693bc0a73">
+  <producedTypes>
+    <managerType typeId="29d3afa2-3be6-4b9a-9242-6fe74769fdaf" valueTypeId="3e81e77a-db1e-43ee-bc72-b38481289c6b"/>
+    <valueManagerType typeId="72380caa-4ce4-43a5-981c-99eb70ba2943" valueTypeId="4e4e2d06-b0f9-45e0-b12d-318112c18412"/>
+    <valueKeyType typeId="c7fdedba-5aff-41ba-b9a5-853135924cad" valueTypeId="3546f4ed-ce15-47de-912a-97b1fb13030b"/>
+  </producedTypes>
+  <name>ГраницыОтметокВремениИсторическихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Границы отметок времени исторических данных</value>
+  </synonym>
+  <type>
+    <types>ValueStorage</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <explanation>
+    <key>ru</key>
+    <value>Структура со свойствами:
+&quot;ТекущаяГраница&quot; - дата, после которой всем данным установлены отметки времени.
+&quot;НачальнаяГраница&quot; - дата, с которой начата установка отметок.
+
+Используется в качестве даты для данных с неопределенной хронологией.</value>
+  </explanation>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="72bba50d-9684-4d9d-82cb-28386a1b1715">
+  <name>СостоянияДействийПропущеноЗеленая</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния действий пропущено зеленая</value>
+  </synonym>
+</mdclass:CommonPicture>

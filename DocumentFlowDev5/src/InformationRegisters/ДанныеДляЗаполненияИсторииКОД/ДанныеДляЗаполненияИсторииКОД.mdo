@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05d16d9e-bac8-4463-a857-cab9a395e644">
+  <producedTypes>
+    <selectionType typeId="603046b1-c038-4829-8d31-6857d778f868" valueTypeId="4fa374b0-6120-4ac5-80ea-29d85b59a108"/>
+    <listType typeId="200eae3e-be1b-44ae-afc2-4a6907dce60c" valueTypeId="d24a02db-305f-45d5-8f43-c9c176503d9b"/>
+    <managerType typeId="65f318eb-d626-4166-bbff-7852c0becdfa" valueTypeId="ce8b11dd-b686-4280-afe0-3227a197b698"/>
+    <recordSetType typeId="80303db8-30db-4716-bbfd-06e0381de0d6" valueTypeId="713d1335-4b0d-4078-a676-9be28107c666"/>
+    <recordKeyType typeId="1ecbab1a-4f28-4429-84db-9dc5d9fe3484" valueTypeId="347c33eb-7048-4c2a-a4a4-3550165c2cb9"/>
+    <recordType typeId="c07e4549-f8dc-4cbd-bd0a-02621b412a9a" valueTypeId="fe2d41c6-a907-4c93-b4f9-f797f4ab2b18"/>
+    <recordManagerType typeId="f41ffc4c-949e-49e4-90f0-402028812604" valueTypeId="3779aaf6-fbde-43a5-805b-046070d96246"/>
+  </producedTypes>
+  <name>ДанныеДляЗаполненияИсторииКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Данные для заполнения истории КОД</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="feb3b38e-46d8-4eeb-ba18-a9bdce86141a">
+    <name>Данные</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="b5024c03-59f8-4c8d-b826-480ec5b7896d">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="e737c5a9-3c7f-4d2d-bf17-165bcf0f3add">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <type>
+      <types>UUID</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

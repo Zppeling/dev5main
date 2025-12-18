@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a430898d-b80c-4547-b4fc-71d486c86f70">
+  <name>ЗагрузитьСхемуДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузить схему данных КОД</value>
+  </synonym>
+  <group>ActionsPanelTools</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

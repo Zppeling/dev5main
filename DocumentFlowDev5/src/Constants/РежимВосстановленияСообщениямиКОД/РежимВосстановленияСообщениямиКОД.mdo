@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4fbfd537-0875-4319-96f2-5297935d19db">
+  <producedTypes>
+    <managerType typeId="5366f2fe-4be6-430f-880c-4b25b9b0e5d2" valueTypeId="7d3cdd23-2775-43af-872c-587cb3fa5aca"/>
+    <valueManagerType typeId="bd7562fe-017c-48d6-912a-0169d795dc39" valueTypeId="655c0f7f-4341-4961-bd48-afc6bdf2ee6a"/>
+    <valueKeyType typeId="93c1e3ca-a058-59b2-a057-74de97fc6333" valueTypeId="8ee5be87-e0e7-5933-9e1f-eb983921799d"/>
+  </producedTypes>
+  <name>РежимВосстановленияСообщениямиКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Режим восстановления сообщениями КОД</value>
+  </synonym>
+  <type>
+    <types>EnumRef.РежимыВосстановленияСообщениямиКОД</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

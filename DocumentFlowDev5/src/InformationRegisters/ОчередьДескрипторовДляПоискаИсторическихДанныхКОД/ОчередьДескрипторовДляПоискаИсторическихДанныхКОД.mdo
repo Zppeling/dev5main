@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a357c69-fd05-41dd-a753-7523eecdfc4b">
+  <producedTypes>
+    <selectionType typeId="67891d3a-dab4-4cf5-b4e7-2da553d7dd0f" valueTypeId="05b88410-8b13-4d63-b72b-6661349e7412"/>
+    <listType typeId="01e4e566-f178-4bae-8ec7-4be4924b1ec0" valueTypeId="1fc7e5d9-d550-4c2d-8937-6dfb85b59612"/>
+    <managerType typeId="b07167f3-daf1-4349-b314-89a5efa93de9" valueTypeId="81c016bb-e321-4250-8d2e-9703028da3e9"/>
+    <recordSetType typeId="19e3ff7d-75f1-4c3b-9c84-f4acd83f9b7f" valueTypeId="45bc3f8a-153a-4dc1-8c8e-d00f2811d358"/>
+    <recordKeyType typeId="e82889b5-7bbc-45a4-b421-c9c6e495f81c" valueTypeId="d13bbe8b-e4d6-44cc-905b-7ee4816d6005"/>
+    <recordType typeId="9c455ec1-6071-411f-9418-4d5df51f168e" valueTypeId="7573e31b-5b43-4d84-965b-93cb7f87177c"/>
+    <recordManagerType typeId="e633f4f5-c948-43a7-844c-15b37b85ef38" valueTypeId="f95fecdd-6d76-446e-a74d-ab0039cd82ef"/>
+  </producedTypes>
+  <name>ОчередьДескрипторовДляПоискаИсторическихДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очередь дескрипторов для поиска исторических данных КОД</value>
+  </synonym>
+  <comment>Очередь в ЦУ, для проверки дескрипторов, нужно ли отправить в ПУ старые объекты по этим дескрипторам</comment>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Запись очереди дескрипторов для отслеживания необходимости отправки в узлы КОД</value>
+  </recordPresentation>
+  <dimensions uuid="9a77a0b2-fcc2-4f09-8be4-a671768ddc68">
+    <name>Дескриптор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дескриптор</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ДескрипторыДоступаОбъектов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="13ada52b-7c1d-4869-bf77-e1b56922320b">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Сотрудники</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

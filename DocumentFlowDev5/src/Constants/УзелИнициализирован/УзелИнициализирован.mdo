@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a329103e-edee-4928-a4be-9c23fa0f529f">
+  <producedTypes>
+    <managerType typeId="635b1403-a889-487f-937a-30503f43f995" valueTypeId="fdd1bbd8-cda6-40b1-a8a3-90b4eb0f9ba2"/>
+    <valueManagerType typeId="66a1e202-ec0d-4caa-9f00-4de3e5223f11" valueTypeId="8d0b07d3-1b48-4001-9b34-17c43bb8f2c2"/>
+    <valueKeyType typeId="db8e1b6e-f3ac-4e25-8456-945ca83c8eb2" valueTypeId="4477e963-cfbf-40d3-804b-f313ab3053f3"/>
+  </producedTypes>
+  <name>УзелИнициализирован</name>
+  <synonym>
+    <key>ru</key>
+    <value>Узел инициализирован</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

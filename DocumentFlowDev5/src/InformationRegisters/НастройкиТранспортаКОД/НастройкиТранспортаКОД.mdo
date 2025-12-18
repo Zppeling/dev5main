@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e6a3c78f-27cc-4268-a51d-477e7a50a87f">
+  <producedTypes>
+    <selectionType typeId="b8f3448b-f2da-4ec7-b7df-15541b53b90a" valueTypeId="38f4963c-c4fe-4b42-a35d-c66458289ff7"/>
+    <listType typeId="406dede5-b47c-42e3-b1f9-e02db920f6a7" valueTypeId="e323db10-0802-465b-ab6d-3df9416e6f88"/>
+    <managerType typeId="0b9bdc17-e927-4021-ae41-86f0cf80d1f8" valueTypeId="78efea1e-13dd-469a-ba7d-ae244dff862d"/>
+    <recordSetType typeId="d2f958d7-4946-483f-835a-b8af3e38cf5c" valueTypeId="ab3c9721-5cf8-4159-9149-c73bf5059426"/>
+    <recordKeyType typeId="65d10e7a-e78e-4acb-bebf-80e51245d8aa" valueTypeId="064691ad-44c8-4cca-a4f6-e5208722a884"/>
+    <recordType typeId="b90f70a9-af60-4134-a561-7f6d022eaf7e" valueTypeId="b4d85f6c-5fde-4f23-92fd-7d2857428298"/>
+    <recordManagerType typeId="4993e25b-1a62-48e6-bab9-b1341dbe4f93" valueTypeId="bb107daa-ec2d-4d87-8e5f-282810857972"/>
+  </producedTypes>
+  <name>НастройкиТранспортаКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройки транспорта КОД</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="11ec5555-8324-4979-aade-a679e08125d1">
+    <name>ВидТранспорта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид транспорта</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыТранспортаКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8c53f25f-c0e9-4987-a10b-4d9e85b8c18b">
+    <name>Настройки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="60f67225-6679-47ea-868e-3194ad684d89">
+    <name>Узел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УзлыКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

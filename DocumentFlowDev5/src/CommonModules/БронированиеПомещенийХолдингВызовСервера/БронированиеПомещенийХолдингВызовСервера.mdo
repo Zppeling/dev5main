@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0ee0e9b8-7b53-4d15-8211-d2a375af97e7">
+  <name>БронированиеПомещенийХолдингВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Бронирование помещений холдинг вызов сервера</value>
+  </synonym>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

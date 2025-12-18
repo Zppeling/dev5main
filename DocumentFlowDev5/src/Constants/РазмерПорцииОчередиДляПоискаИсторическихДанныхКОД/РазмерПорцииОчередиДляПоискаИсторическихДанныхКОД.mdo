@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b9acef83-ca56-4179-9ef4-49f1c0c71955">
+  <producedTypes>
+    <managerType typeId="e9ef9193-271b-492a-b13c-d205bda5494f" valueTypeId="5620fda6-d611-40ed-b4ce-7db5d973fafe"/>
+    <valueManagerType typeId="c3a6ee3f-7f2b-4e10-bff1-08e68e18f1ee" valueTypeId="330eae87-06a1-45ae-92b2-1615d760b3fb"/>
+    <valueKeyType typeId="6542941e-612a-4882-81e2-96ac8d14d42d" valueTypeId="75669d64-b200-43e8-b0f0-4239e8cf8d22"/>
+  </producedTypes>
+  <name>РазмерПорцииОчередиДляПоискаИсторическихДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Размер порции очереди для поиска исторических данных КОД</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>4</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <toolTip>
+    <key>ru</key>
+    <value>Размер порции очереди &quot;Дескриптор+Сотрудник&quot; отслеживания расширения доступа для отправки в узлы.
+Это количество обрабатывается за один сеанс работы регламентного задания</value>
+  </toolTip>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

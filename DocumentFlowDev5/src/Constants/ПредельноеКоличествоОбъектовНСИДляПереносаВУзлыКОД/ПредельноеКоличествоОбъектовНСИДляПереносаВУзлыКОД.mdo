@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96cc6ace-b21d-4750-948a-dedaa2b6d79e">
+  <producedTypes>
+    <managerType typeId="33b5e337-cff4-463a-a60c-62674a99bede" valueTypeId="e359822f-5928-4027-8556-928b058ab5a2"/>
+    <valueManagerType typeId="b3f17167-df22-473e-856a-28e0e6d4b6e6" valueTypeId="4edbf0dc-5512-46f1-b35b-9160b26e5f5a"/>
+    <valueKeyType typeId="78ead6a0-8062-4352-9fbd-dde6343a6ca5" valueTypeId="896954d4-df89-4f42-b11d-e23d145222a5"/>
+  </producedTypes>
+  <name>ПредельноеКоличествоОбъектовНСИДляПереносаВУзлыКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Предельное количество объектов НСИ для переноса в узлы КОД</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>12</precision>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c2c0e56d-d71e-4adb-8f74-c09b6571eced">
+  <producedTypes>
+    <containerType typeId="018d59d3-e45d-4a87-8f2f-ce87073e9845" valueTypeId="31bdb1dd-e195-44a9-897e-e7148a5158f5"/>
+  </producedTypes>
+  <name>НаборыЗаписейРегистровКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Наборы записей регистров КОД</value>
+  </synonym>
+  <type>
+    <types>InformationRegisterRecordSet.СловарьСопоставленияНоменклатурыБЭД</types>
+    <types>InformationRegisterRecordSet.УчетныеЗаписиЭДО</types>
+  </type>
+</mdclass:DefinedType>

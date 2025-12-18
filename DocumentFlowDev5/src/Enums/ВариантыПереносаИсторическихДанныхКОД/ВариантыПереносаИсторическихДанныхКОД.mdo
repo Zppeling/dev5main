@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9cffc620-a7b8-43f4-88a6-0bb28868d890">
+  <producedTypes>
+    <refType typeId="5f05a20f-c65e-4fe3-9d57-e5ba5166f410" valueTypeId="2bfbcd42-5bd1-45ec-8175-dc50b1491d34"/>
+    <listType typeId="b4b3007f-debe-4c90-8251-d9f636beba80" valueTypeId="abce6601-3ab1-401f-ba2b-1f5f1a2c581a"/>
+    <managerType typeId="0cd6ea34-0397-45f9-897f-c639d408b88c" valueTypeId="aba1415e-8e0d-45c2-a7e0-8ddd58bb993b"/>
+  </producedTypes>
+  <name>ВариантыПереносаИсторическихДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Варианты переноса исторических данных КОД</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="bdbaf727-76f3-4ed8-b38d-b44d8346dad2">
+    <name>Обратный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обратный</value>
+    </synonym>
+    <comment>От указанного момента времени к началу времен</comment>
+  </enumValues>
+  <enumValues uuid="ef40c9fb-5043-4b21-97cf-f0763f05c87d">
+    <name>ОбратныйСОтбором</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обратный (с отбором)</value>
+    </synonym>
+    <comment>От указанного момента времени к началу времен (с отбором)</comment>
+  </enumValues>
+  <enumValues uuid="dabf6e97-cd72-479a-9b99-ff2cdfe1ee60">
+    <name>Прямой</name>
+    <synonym>
+      <key>ru</key>
+      <value>Прямой</value>
+    </synonym>
+    <comment>От указанного момента времени (в прошлом) к текущему</comment>
+  </enumValues>
+</mdclass:Enum>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7519dcbd-6058-491b-8a86-0a41f51fade1">
+  <producedTypes>
+    <managerType typeId="a0dcb793-65bd-4551-b093-5cad835d1cbc" valueTypeId="2101ea76-08f0-4ad4-aa25-e7990dff7b78"/>
+    <valueManagerType typeId="69b384e2-edd3-41a0-94a8-965a9f81e09c" valueTypeId="ce2b2158-5dab-441b-8a23-c4613249b7b8"/>
+    <valueKeyType typeId="7fdba8c1-20b0-5cf2-a24a-9e94aad55e99" valueTypeId="2ce9fa84-6e06-5cd5-922d-be66e6db7883"/>
+  </producedTypes>
+  <name>ВестиПодробныеЗамерыВремениКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вести подробные замеры времени КОД</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

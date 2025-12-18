@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bc7e328b-e9e3-451e-9c4f-46aa06a02e9c">
+  <producedTypes>
+    <managerType typeId="e28f00b0-7894-480c-8e6a-c1b654fb79f6" valueTypeId="3eb8f7fc-18c5-45da-826c-862e577ca677"/>
+    <valueManagerType typeId="5c6723f9-5b17-45c6-b4d1-d8a7d22b62f9" valueTypeId="7221c8c5-0e29-4a1a-8e9a-b9d7af96bc57"/>
+    <valueKeyType typeId="c3ed2812-6d2a-48ab-9fbb-57a39a396c25" valueTypeId="2ebef716-83ff-4721-9c2a-40b09f97dcaa"/>
+  </producedTypes>
+  <name>ШагУстановкиОтметокИсторическихДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Шаг установки отметок исторических данных, сек</value>
+  </synonym>
+  <comment>Период данных для обработки за один вызов регламентного задания</comment>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>10</precision>
+    </numberQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

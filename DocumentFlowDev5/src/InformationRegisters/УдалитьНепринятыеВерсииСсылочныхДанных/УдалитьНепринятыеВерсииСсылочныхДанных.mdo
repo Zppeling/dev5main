@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6ac86184-e85f-4565-b93c-f76f1882e2e8">
+  <producedTypes>
+    <selectionType typeId="08baf396-a581-440b-aa58-2a4ae2edb8ec" valueTypeId="711611f3-2f34-4060-b0bc-bf77c603e0b2"/>
+    <listType typeId="78695fb9-ac49-4a19-b13d-1dcf61be7f86" valueTypeId="3f58918a-b5b3-44fa-bb1b-ed6357eadb2a"/>
+    <managerType typeId="459cf0c7-edda-4932-bf3c-d3cb77b79c82" valueTypeId="eda77c8d-5c31-41c5-9afe-fc8cfe37f871"/>
+    <recordSetType typeId="b4edc245-0a9c-45e3-8682-a064bca3a977" valueTypeId="3a1fd168-4df3-48d8-9107-db1a30a02ccb"/>
+    <recordKeyType typeId="51f321fd-66c1-445f-a71a-2e33e121c338" valueTypeId="086ee39f-b825-4145-8eae-5cad46f05c25"/>
+    <recordType typeId="0a15cc58-e855-44c7-ad3c-a50438e9ffd2" valueTypeId="d348f37f-4849-4174-a654-288992b6b61e"/>
+    <recordManagerType typeId="f5ac65c8-3cfe-473f-97ef-56e395693f41" valueTypeId="419330ef-f0f6-4c94-b905-7e0cd488f943"/>
+  </producedTypes>
+  <name>УдалитьНепринятыеВерсииСсылочныхДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>(Не используется) непринятые версии ссылочных данных</value>
+  </synonym>
+  <editType>InDialog</editType>
+  <defaultRecordForm>InformationRegister.УдалитьНепринятыеВерсииСсылочныхДанных.Form.ФормаЗаписи</defaultRecordForm>
+  <defaultListForm>InformationRegister.УдалитьНепринятыеВерсииСсылочныхДанных.Form.ФормаСписка</defaultListForm>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Непринятая версия ссылочных данных</value>
+  </recordPresentation>
+  <resources uuid="c806c3b8-8ea3-497f-8362-5281b9d6931f">
+    <name>ДанныеВерсии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Данные версии</value>
+    </synonym>
+    <type>
+      <types>ValueStorage</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="a415405d-1ee8-4023-86f5-474d3cf0b07f">
+    <name>Дата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="88a378f7-9a48-4e8d-a6d3-acbedbc4ad12">
+    <name>ОтметкаНепринятойВерсии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отметка непринятой версии</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="92885ba1-dea9-49f0-955f-f66d909ef90d">
+    <name>ОтметкаСохраненнойВерсии</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отметка сохраненной версии</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="37da2276-90b1-42e8-af47-77ad6f25e2cb">
+    <name>Причина</name>
+    <synonym>
+      <key>ru</key>
+      <value>Причина</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ПричиныОтказаЗаписиДанныхКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f57ac3fd-bc81-4da7-92e6-7d8d8432de9b">
+    <name>Ключ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ключ</value>
+    </synonym>
+    <type>
+      <types>AnyRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="c639b3b7-5061-4acb-ad12-1734c354d6e3">
+    <name>Узел</name>
+    <synonym>
+      <key>ru</key>
+      <value>Узел</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.УзлыКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+  </dimensions>
+  <dimensions uuid="f7807312-b11c-4470-818c-87f67460b5c8">
+    <name>ИмяСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя сообщения</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ИмяСообщенияКОД</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <forms uuid="dd884051-9598-4e76-a256-a05c569711d9">
+    <name>ФормаЗаписи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма записи</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="79b0cf4a-bfcc-4ec3-810d-cfbfddc7c309">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="8931b5f9-5514-4320-8a6a-68b939dd725d">
+    <name>НепринятыеВерсииУзла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Непринятые версии</value>
+    </synonym>
+    <group>FormCommandBarImportant</group>
+    <commandParameterType>
+      <types>CatalogRef.УзлыКОД</types>
+    </commandParameterType>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:InformationRegister>

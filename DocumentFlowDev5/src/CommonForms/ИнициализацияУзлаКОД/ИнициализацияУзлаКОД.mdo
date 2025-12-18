@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonForm xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="39ab29f4-6236-40f3-be4b-0fcd80d6ef30">
+  <name>ИнициализацияУзлаКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Инициализация узла обмена данными</value>
+  </synonym>
+  <usePurposes>PersonalComputer</usePurposes>
+  <usePurposes>MobileDevice</usePurposes>
+</mdclass:CommonForm>

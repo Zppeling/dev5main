@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3080d319-7ad3-49ad-855c-18caa70f4fcf">
+  <producedTypes>
+    <managerType typeId="03f61d4d-561c-4e87-8482-943813c5f1a2" valueTypeId="ec9c4536-497e-4d0b-bc51-514781c526af"/>
+    <valueManagerType typeId="34638354-e4d7-446f-98e6-50e571b509e5" valueTypeId="5927ace9-c336-476b-8a40-b3f9e6831228"/>
+    <valueKeyType typeId="03aad2ae-1159-54e2-9785-97925cd3577c" valueTypeId="9b90cecb-923e-52ac-bb63-c3e3bd782ac4"/>
+  </producedTypes>
+  <name>ВерсияКонфигурацииТиповДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Версия конфигурации типов данных КОД</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>15</length>
+    </stringQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

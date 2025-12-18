@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="efddb44f-07d6-42b1-9523-f9ff651a30f8">
+  <name>КОДПереопределяемый</name>
+  <synonym>
+    <key>ru</key>
+    <value>КОД Переопределяемый</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

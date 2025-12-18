@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:EventSubscription xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a27b34fa-48fd-4ca2-9fc6-aee713c3aa07">
+  <name>КОДПриЗаписиКонстанты</name>
+  <synonym>
+    <key>ru</key>
+    <value>При записи константы (КОД)</value>
+  </synonym>
+  <source>
+    <types>DefinedType.КонстантыКОД</types>
+  </source>
+  <event>OnWrite</event>
+  <handler>CommonModule.КОДСобытия.ПриЗаписиКонстанты</handler>
+</mdclass:EventSubscription>

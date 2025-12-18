@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e429791-9318-4850-859e-90e81980f92e">
+  <name>Холдинг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Холдинг</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>CommonModule.БизнесПроцессыИЗадачиХолдинг</content>
+  <content>CommonModule.БронированиеПомещенийХолдинг</content>
+  <content>CommonModule.БронированиеПомещенийХолдингВызовСервера</content>
+  <content>CommonModule.БронированиеПомещенийХолдингКлиент</content>
+  <content>CommonModule.БронированиеПомещенийХолдингПовтИсп</content>
+  <content>CommonModule.ДействияХолдингСервер</content>
+  <content>CommonModule.ДелопроизводствоХолдинг</content>
+  <content>CommonModule.ДокументооборотПраваДоступаХолдинг</content>
+  <content>CommonModule.ОбменСКонтрагентамиДОХолдинг</content>
+  <content>CommonModule.ОбменСКонтрагентамиДОХолдингВызовСервера</content>
+  <content>CommonModule.ОбменСКонтрагентамиДОХолдингКлиент</content>
+  <content>CommonModule.ОбменСКонтрагентамиДОХолдингКлиентСервер</content>
+  <content>CommonModule.ОбновлениеИнформационнойБазыХолдинг</content>
+  <content>CommonModule.ОбработкиОбъектовХолдингВызовСервера</content>
+  <content>CommonModule.ОбработкиОбъектовХолдингСервер</content>
+  <content>CommonModule.ОбсужденияДокументооборотХолдинг</content>
+  <content>CommonModule.ОбщегоНазначенияДокументооборотХолдинг</content>
+  <content>CommonModule.ОбщегоНазначенияДокументооборотХолдингВызовСервера</content>
+  <content>CommonModule.ОбщегоНазначенияДокументооборотХолдингКлиент</content>
+  <content>CommonModule.РаботаСБизнесПроцессамиХолдинг</content>
+  <content>CommonModule.РаботаСБизнесПроцессамиХолдингВызовСервера</content>
+  <content>CommonModule.РаботаСБизнесПроцессамиХолдингКлиент</content>
+  <content>CommonModule.РаботаСБизнесПроцессамиХолдингКлиентСервер</content>
+  <content>CommonModule.РаботаСКонтрагентамиДокументооборотХолдинг</content>
+  <content>CommonModule.РаботаСКонтрагентамиДокументооборотХолдингКлиент</content>
+  <content>CommonModule.РаботаСКонтрагентамиДокументооборотХолдингКлиентСервер</content>
+  <content>CommonModule.РаботаСФайламиХолдинг</content>
+  <content>CommonModule.РаботаСФормамиХолдинг</content>
+  <content>CommonModule.РаботаСФормамиХолдингПереопределяемый</content>
+  <content>CommonModule.ЭлектроннаяПодписьДокументооборотХолдинг</content>
+  <content>ScheduledJob.ПодтверждениеБронированияПомещений</content>
+  <content>CommonModule.ФайловыеФункцииХолдингСлужебныйКлиентСервер</content>
+  <parentSubsystem>Subsystem.СтандартныеПодсистемыДокументооборота</parentSubsystem>
+</mdclass:Subsystem>

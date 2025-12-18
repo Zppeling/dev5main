@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="655f6fba-3bdd-4df3-9da3-089a16acf667">
+  <producedTypes>
+    <managerType typeId="ff400a5c-b1cf-4e0c-a1d4-db99d7025a87" valueTypeId="31f791e8-43ab-4122-8675-61d175b0606f"/>
+    <valueManagerType typeId="20812a88-f203-4123-a767-328dfd80bbf9" valueTypeId="68b23f32-17dc-46ea-9432-e50d86a1376d"/>
+    <valueKeyType typeId="8d8c76f8-0001-582d-b229-201c949343a5" valueTypeId="7b47623f-edc0-532b-96ae-0f27f6967b7f"/>
+  </producedTypes>
+  <name>ИспользоватьОтложеннуюОбработкуДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать отложенную обработку данных КОД</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6cb3ca6-a623-4585-a8fc-458891ddf255">
+  <name>АдресХранилищаДанныхОтложеннойЗаписи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Адрес хранилища данных отложенной записи</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>250</length>
+    </stringQualifiers>
+  </type>
+</mdclass:SessionParameter>

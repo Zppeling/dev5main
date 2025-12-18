@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:XDTOPackage xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f5e6fc3-995a-4011-8858-39397012afaa">
+  <name>КОД_1_4</name>
+  <synonym>
+    <key>ru</key>
+    <value>КОД 1.4</value>
+  </synonym>
+  <namespace>http://v8.1c.ru/doc8/CDE/1_4</namespace>
+</mdclass:XDTOPackage>

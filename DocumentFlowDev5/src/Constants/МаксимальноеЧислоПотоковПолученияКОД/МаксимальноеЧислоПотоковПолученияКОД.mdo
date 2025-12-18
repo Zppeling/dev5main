@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0616bb0-b39c-4555-b6dd-a389c4ac1c4b">
+  <producedTypes>
+    <managerType typeId="7ca312b3-7b57-4b2d-b3fa-37bf1c65c1d8" valueTypeId="cd0d7a59-639a-46bd-bba3-7f0adf813c13"/>
+    <valueManagerType typeId="45b8c5ba-1954-444b-a300-5d32f39d56ca" valueTypeId="8d586bc8-2e62-4062-b58a-d2560705e63c"/>
+    <valueKeyType typeId="a00c028a-188b-42c1-8af0-97953ad73f30" valueTypeId="60909644-200a-4244-b25f-748aef2e20d8"/>
+  </producedTypes>
+  <name>МаксимальноеЧислоПотоковПолученияКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Максимальное число потоков получения КОД</value>
+  </synonym>
+  <type>
+    <types>Number</types>
+    <numberQualifiers>
+      <precision>5</precision>
+      <nonNegative>true</nonNegative>
+    </numberQualifiers>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

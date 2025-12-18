@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e5e1d682-5248-4c3c-ad9e-3dee97a67103">
+  <name>ОбщегоНазначенияДокументооборотХолдингВызовСервера</name>
+  <synonym>
+    <key>ru</key>
+    <value>Общего назначения документооборот холдинг вызов сервера</value>
+  </synonym>
+  <comment>Серверные процедуры и функции общего назначения</comment>
+  <server>true</server>
+  <serverCall>true</serverCall>
+</mdclass:CommonModule>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DefinedType xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b4937daf-5c19-44af-b22e-cd271ada13b8">
+  <producedTypes>
+    <containerType typeId="3fd5d316-58fb-4071-8bf6-dd4fe6d2c93a" valueTypeId="3b0717c8-a29c-479e-88da-4bce1fbf6e1f"/>
+  </producedTypes>
+  <name>ИмяСообщенияКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Имя сообщения КОД</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>31</length>
+      <fixed>true</fixed>
+    </stringQualifiers>
+  </type>
+</mdclass:DefinedType>

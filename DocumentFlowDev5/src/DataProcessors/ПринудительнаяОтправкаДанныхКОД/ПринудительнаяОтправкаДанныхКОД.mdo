@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="05939626-7d1b-4c19-8f34-942251c428bb">
+  <producedTypes>
+    <objectType typeId="9e81b39a-765a-4810-a7ca-f4a47bd7e0f7" valueTypeId="864c4a3c-3fcb-4d3e-8ac5-91b7b81cb773"/>
+    <managerType typeId="fdf576be-1898-4ed2-a3e3-47e0bc8ba435" valueTypeId="28fd7af3-58bc-467c-aeba-0d9cb05a675b"/>
+  </producedTypes>
+  <name>ПринудительнаяОтправкаДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Принудительная отправка данных КОД</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ПринудительнаяОтправкаДанныхКОД.Form.Форма</defaultForm>
+  <forms uuid="e4df5b6b-8320-42d5-acaa-2ba84b768658">
+    <name>ВыборКонстанты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор константы</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="26092726-dbaf-4d67-b262-b1ed7b5ac164">
+    <name>ВыборОбъектовОтбором</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выбор объектов отбором</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ada41f16-1f05-47b0-b845-14736ac42df6">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

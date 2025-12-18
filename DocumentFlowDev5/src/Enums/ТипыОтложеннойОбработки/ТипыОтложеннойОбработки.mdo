@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d3b8d85a-bf3e-4b36-a0d0-39a34e6d780d">
+  <producedTypes>
+    <refType typeId="306d8106-d46e-44d9-befa-237e7fb6143c" valueTypeId="30bd1330-6a6d-4cef-a415-c1fc03a644f9"/>
+    <listType typeId="a2341727-a176-4b45-b215-1ddc4a499910" valueTypeId="767b4fcf-ccfa-4c5a-bad2-fb91aeb6db33"/>
+    <managerType typeId="36850333-49a2-4401-af05-ca7480f10a0d" valueTypeId="857d08c4-6381-4b88-b0c3-c5c1d3a02867"/>
+  </producedTypes>
+  <name>ТипыОтложеннойОбработки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы отложенной обработки</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="2ae968e4-690a-4e7b-a109-7411323dfac8">
+    <name>ЗаменаСсылок</name>
+    <synonym>
+      <key>ru</key>
+      <value>Замена ссылок</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d585a266-98cb-4995-a91e-94cccd45691c">
+    <name>ЗамерыВремени</name>
+    <synonym>
+      <key>ru</key>
+      <value>Замеры времени</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f3dd1b8b-503a-495e-bd22-3c159155e531">
+    <name>ОбновлениеАдреснойКниги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление адресной книги</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9b7b871d-035f-4fdf-9ded-b0d8e20f1e87">
+    <name>ОбновлениеДанныхКэширующихОбъектов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление данных кэширующих объектов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="485b4a20-1e06-4e62-bb48-e1d8665dae2e">
+    <name>ОбновлениеОбсуждений</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление обсуждений</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="cb7cb0ac-8f09-4c46-a692-3861fc7350b1">
+    <name>ОбновлениеСоставовГруппПользователей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление составов групп пользователей</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="24fd5987-ea3f-42da-bf1b-c6f2866eec8f">
+    <name>ОбновлениеСотрудниковВКонтейнерах</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обновление сотрудников в контейнерах</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5f178728-3d95-45ad-9416-43e1b845e401">
+    <name>ОбработатьЗаписьПравообразующегоОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработать запись правообразующего объекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="ad2837e7-b331-4200-8f29-5405d30f1077">
+    <name>ОбработатьЗаписьПравообразующегоРегистра</name>
+    <synonym>
+      <key>ru</key>
+      <value>Обработать запись правообразующего регистра</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f88b36aa-1f48-4f15-87c7-6f730cd409ee">
+    <name>ОпределениеДескрипторов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Определение дескрипторов</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="53873beb-6f50-42e9-8c1d-4219067ff55e">
+    <name>ОпределитьДескрипторДоступаНабораЗаписей</name>
+    <synonym>
+      <key>ru</key>
+      <value>Определить дескриптор доступа набора записей</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e956c241-a786-4ab9-a140-1bcc26d75bfe">
+    <name>ОпределитьДескрипторДоступаОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Определить дескриптор доступа объекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="4d3c4abc-161c-4581-8218-f3e117b411ae">
+    <name>ОпределитьПраваФайла</name>
+    <synonym>
+      <key>ru</key>
+      <value>Определить права файла</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d1afd89b-e528-420b-b3c8-299e69497725">
+    <name>ОтправитьДвоичныеДанныеОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправить двоичные данные объекта</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="9d8eb63d-4257-46d5-bf71-1713ee8ffc75">
+    <name>ПолноеОбновлениеАдреснойКниги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное обновление адресной книги</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="90c5228e-6a74-4137-b06a-533e5c7c1107">
+    <name>ПолучитьДвоичныеДанныеОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получить двоичные данные объекта</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

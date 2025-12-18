@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10f1f480-b1b1-472d-81d9-141e4c9d3c9b">
+  <name>ДокументооборотПраваДоступаХолдинг</name>
+  <synonym>
+    <key>ru</key>
+    <value>Документооборот права доступа Холдинг</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

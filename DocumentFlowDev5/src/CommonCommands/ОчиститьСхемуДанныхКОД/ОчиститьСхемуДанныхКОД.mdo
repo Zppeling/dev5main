@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="cff0d000-fa3a-4564-bf0b-02709e41cd9c">
+  <name>ОчиститьСхемуДанныхКОД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Очистить схему данных КОД</value>
+  </synonym>
+  <group>ActionsPanelTools</group>
+  <commandParameterType/>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>
